@@ -76,5 +76,14 @@ input{
     padding: 10px;
 }
 .isHidden{
-    display: none;
+    display: none !important
+}
+.menuPopup{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    padding: 5px;
+    border: 2px black solid;
+    border-radius: 5px;
 }
